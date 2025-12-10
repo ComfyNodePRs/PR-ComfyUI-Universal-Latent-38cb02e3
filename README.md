@@ -16,7 +16,7 @@ An enhanced empty latent node for ComfyUI with extended aspect ratio support and
 1. Clone this repository into your ComfyUI `custom_nodes` directory:
    ```
    cd ComfyUI/custom_nodes
-   git clone https://github.com/yourusername/ComfyUI-Universal-Latent.git
+   git clone https://github.com/theshubzworld/ComfyUI-Universal-Latent.git
    ```
 
 2. Restart ComfyUI
